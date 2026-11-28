@@ -47,6 +47,106 @@
  },
  "messages": [
   {
+   "id": "1576385902249377814",
+   "timestamp": "2026-11-28T23:54:46.930000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`ba2f5ff`](https://github.com/TriggerPush/Redzs/commit/ba2f5ff852dee576a2169c4125eb5d861d7de2e2) rest of the ambience - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/ba2f5ff852dee576a2169c4125eb5d861d7de2e2",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1576385770497769655",
+   "timestamp": "2026-11-28T23:54:15.518000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`91a18a8`](https://github.com/TriggerPush/Redzs/commit/91a18a801271cb895a7dede753bcc1536c9db6f1) Add files via upload - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/91a18a801271cb895a7dede753bcc1536c9db6f1",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1576385666919698623",
+   "timestamp": "2026-11-28T23:53:50.823000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[TriggerPush/Redzs] New comment on commit `5a06800`",
+     "description": "this is just for the new ambience sound it has",
+     "url": "https://github.com/TriggerPush/Redzs/commit/5a06800635b9f2e1b78b253268f4a37e5cca2531#commitcomment-212296753",
+     "color": null,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1576385582312063009",
+   "timestamp": "2026-11-28T23:53:30.651000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`5a06800`](https://github.com/TriggerPush/Redzs/commit/5a06800635b9f2e1b78b253268f4a37e5cca2531) Add files via upload - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/5a06800635b9f2e1b78b253268f4a37e5cca2531",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1575741888726831145",
    "timestamp": "2026-11-27T05:15:42.141000+00:00",
    "edited": null,
@@ -4568,107 +4668,6 @@
    },
    "attachments": [],
    "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1556739373687504896",
-   "timestamp": "2026-10-05T18:46:29.506000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "https://medal.tv/games/garrys-mod/clips/nFjPnXeMBeU9WKJ0n?invite=cr-MSxKTjIsMjA3NzY0MTA1",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "Untitled - Clipped Garry's Mod with Medal.tv",
-     "description": "Watch Untitled by skeleton88 and millions of other Garry's Mod videos on Medal. #garrysmod",
-     "url": "https://medal.tv/games/garrys-mod/clips/nFjPnXeMBeU9WKJ0n?invite=cr-MSxKTjIsMjA3NzY0MTA1",
-     "color": null,
-     "author": "skeleton88",
-     "footer": null,
-     "thumbnail": "data/media/1556739373687504896-e0-thumb.jpg",
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1556733529000255623",
-   "timestamp": "2026-10-05T18:23:16.024000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`ee82684`](https://github.com/TriggerPush/Redzs/commit/ee826845c20ef8d46f56e9e36d669032130db6b4) add kill icon fully - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/ee826845c20ef8d46f56e9e36d669032130db6b4",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1556733276297756753",
-   "timestamp": "2026-10-05T18:22:15.775000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`f6305a0`](https://github.com/TriggerPush/Redzs/commit/f6305a0d92de28eb45ab0ab302242f2e6357cf02) zaurdian poop - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/f6305a0d92de28eb45ab0ab302242f2e6357cf02",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1556733065903079445",
-   "timestamp": "2026-10-05T18:21:25.613000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`f15b0ea`](https://github.com/TriggerPush/Redzs/commit/f15b0eacde440771d26e63587a5c872044d3bc45) zaurdian animated icon - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/f15b0eacde440771d26e63587a5c872044d3bc45",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
    "reactions": []
   }
  ]
