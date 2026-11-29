@@ -47,6 +47,81 @@
  },
  "messages": [
   {
+   "id": "1576474767513493595",
+   "timestamp": "2026-11-29T05:47:54.060000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`de146e9`](https://github.com/TriggerPush/Redcore/commit/de146e96e4263827032ab5feec3ad2e71603c4e5) Add marriage system - Still needs sound - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/de146e96e4263827032ab5feec3ad2e71603c4e5",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1576474504044089508",
+   "timestamp": "2026-11-29T05:46:51.244000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`af04b5a`](https://github.com/TriggerPush/Redcore/commit/af04b5a0fbe2aa8e920b2862d0c9dd7d87ee57c8) add marriage system - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/af04b5a0fbe2aa8e920b2862d0c9dd7d87ee57c8",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1576474365728653373",
+   "timestamp": "2026-11-29T05:46:18.267000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`49af0a9`](https://github.com/TriggerPush/Redcore/commit/49af0a96e0144edf72e2e9fe3428bb21605234d6) Add marriage system - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/49af0a96e0144edf72e2e9fe3428bb21605234d6",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1576403158060503272",
    "timestamp": "2026-11-29T01:03:21.036000+00:00",
    "edited": null,
@@ -4607,81 +4682,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`6b94767`](https://github.com/TriggerPush/Redzs/commit/6b94767771265ac55bfd57dbf783a8ba082444dd) entire melee stock removal - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/6b94767771265ac55bfd57dbf783a8ba082444dd",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557050989079568487",
-   "timestamp": "2026-10-06T15:24:44.405000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`03a3c32`](https://github.com/TriggerPush/Redzs/commit/03a3c3202b17e121777a656a8f01d469b4186c8b) t5 guns max stock removal - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/03a3c3202b17e121777a656a8f01d469b4186c8b",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557048271028097065",
-   "timestamp": "2026-10-06T15:13:56.371000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`78c6a3d`](https://github.com/TriggerPush/Redzs/commit/78c6a3d343eb92a3640819d94b76cc250093aeaf) part 2 t4 guns - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/78c6a3d343eb92a3640819d94b76cc250093aeaf",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557048143156346961",
-   "timestamp": "2026-10-06T15:13:25.884000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`f225581`](https://github.com/TriggerPush/Redzs/commit/f225581649481ae397b082c3fbc25291c13ac23b) remove t4 gun stock part 1 - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/f225581649481ae397b082c3fbc25291c13ac23b",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
