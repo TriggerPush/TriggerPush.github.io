@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1576387010904596702",
+   "timestamp": "2026-11-28T23:59:11.254000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`1986196`](https://github.com/TriggerPush/Redzs/commit/19861965c1449fca80bede4c42d02d763f37b00f) add the newer sck stuff (delete this if it caus... - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/19861965c1449fca80bede4c42d02d763f37b00f",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1576385902249377814",
    "timestamp": "2026-11-28T23:54:46.930000+00:00",
    "edited": null,
@@ -4652,22 +4677,6 @@
      "fields": []
     }
    ],
-   "reactions": []
-  },
-  {
-   "id": "1556739530600480780",
-   "timestamp": "2026-10-05T18:47:06.917000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "<@464846665707421716>",
-   "mentions": {
-    "464846665707421716": "Captain𝕭𝖆𝖑𝖑𝖘"
-   },
-   "attachments": [],
-   "embeds": [],
    "reactions": []
   }
  ]
