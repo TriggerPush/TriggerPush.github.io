@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1576670491098480822",
+   "timestamp": "2026-11-29T18:45:38.199000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`d784d48`](https://github.com/TriggerPush/Redcore/commit/d784d488af4942af08876784151975eaf638c255) Fix banner stretch - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/d784d488af4942af08876784151975eaf638c255",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1576474767513493595",
    "timestamp": "2026-11-29T05:47:54.060000+00:00",
    "edited": null,
@@ -4657,31 +4682,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`4b07d3b`](https://github.com/TriggerPush/Redzs/commit/4b07d3bd17ef57c6c0f717274bf8c06ce85ae7c9) t6 guns final stock removal - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/4b07d3bd17ef57c6c0f717274bf8c06ce85ae7c9",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557052457576833025",
-   "timestamp": "2026-10-06T15:30:34.522000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`6b94767`](https://github.com/TriggerPush/Redzs/commit/6b94767771265ac55bfd57dbf783a8ba082444dd) entire melee stock removal - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/6b94767771265ac55bfd57dbf783a8ba082444dd",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
