@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1576398456652566560",
+   "timestamp": "2026-11-29T00:44:40.133000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`515d6a4`](https://github.com/TriggerPush/Redzs/commit/515d6a4bf533141843b7a4fab5e78443e6cd3a8a) revert - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/515d6a4bf533141843b7a4fab5e78443e6cd3a8a",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1576387010904596702",
    "timestamp": "2026-11-28T23:59:11.254000+00:00",
    "edited": null,
@@ -4652,31 +4677,6 @@
    "mentions": {},
    "attachments": [],
    "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1557045117775511553",
-   "timestamp": "2026-10-06T15:01:24.577000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`e20ca50`](https://github.com/TriggerPush/Redzs/commit/e20ca50b47822b0af7529f0c9d48d95b2ef65197) remove explosion sound effect and explosion fro... - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/e20ca50b47822b0af7529f0c9d48d95b2ef65197",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
    "reactions": []
   }
  ]
