@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1576403158060503272",
+   "timestamp": "2026-11-29T01:03:21.036000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`335b688`](https://github.com/TriggerPush/Redcore/commit/335b68892c0420c1e73728da2983b973f44180a8) oops (brap) - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redcore/commit/335b68892c0420c1e73728da2983b973f44180a8",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1576401768319950849",
    "timestamp": "2026-11-29T00:57:49.696000+00:00",
    "edited": null,
@@ -4657,31 +4682,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`f225581`](https://github.com/TriggerPush/Redzs/commit/f225581649481ae397b082c3fbc25291c13ac23b) remove t4 gun stock part 1 - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/f225581649481ae397b082c3fbc25291c13ac23b",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557045480784138313",
-   "timestamp": "2026-10-06T15:02:51.125000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`ebc75ee`](https://github.com/TriggerPush/Redzs/commit/ebc75eeb30b2d044ab4bb8096946836912fae7dc) slightly nerf the swing speed you gain from upg... - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/ebc75eeb30b2d044ab4bb8096946836912fae7dc",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
