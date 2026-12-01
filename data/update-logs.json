@@ -119,7 +119,16 @@
      "fields": []
     }
    ],
-   "reactions": []
+   "reactions": [
+    {
+     "count": 1,
+     "emoji": {
+      "id": null,
+      "name": "🤑",
+      "animated": false
+     }
+    }
+   ]
   },
   {
    "id": "1576474365728653373",
