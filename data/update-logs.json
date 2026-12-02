@@ -47,6 +47,131 @@
  },
  "messages": [
   {
+   "id": "1577534628330217557",
+   "timestamp": "2026-12-02T03:59:24.570000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`70b812e`](https://github.com/TriggerPush/Redcore/commit/70b812e46178867da332aa8f555672a51687b3b0) Add quick admin - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/70b812e46178867da332aa8f555672a51687b3b0",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1577534345252569230",
+   "timestamp": "2026-12-02T03:58:17.079000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`f0dc487`](https://github.com/TriggerPush/Redcore/commit/f0dc48741e06523cbb86c06fea88dceeaf8098ae) Update rc settings. - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/f0dc48741e06523cbb86c06fea88dceeaf8098ae",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1577534212196536403",
+   "timestamp": "2026-12-02T03:57:45.356000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`9c06df0`](https://github.com/TriggerPush/Redcore/commit/9c06df094f228b17e489d4f69cabb849b03ce6a3) spray changes. Such as a spray by: feature - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/9c06df094f228b17e489d4f69cabb849b03ce6a3",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1577534050716098724",
+   "timestamp": "2026-12-02T03:57:06.856000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`445adb9`](https://github.com/TriggerPush/Redcore/commit/445adb9d7984b148117418ecd0cd4882af3802c4) Put this in the wrong spot. oops - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/445adb9d7984b148117418ecd0cd4882af3802c4",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1577533858188894290",
+   "timestamp": "2026-12-02T03:56:20.954000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`3c9af53`](https://github.com/TriggerPush/Redcore/commit/3c9af538329fbb5d689a230a43b276032be91330) More rc settings - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/3c9af538329fbb5d689a230a43b276032be91330",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1577533604525907990",
    "timestamp": "2026-12-02T03:55:20.476000+00:00",
    "edited": null,
@@ -4555,131 +4680,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`eee0b55`](https://github.com/TriggerPush/Redzs/commit/eee0b55b2574e4a218134763585c27273a4d2fb3) Small Weapon Rebalance Update - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/eee0b55b2574e4a218134763585c27273a4d2fb3",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1559354700359409704",
-   "timestamp": "2026-10-12T23:58:51.975000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`f3869c9`](https://github.com/TriggerPush/Redzs/commit/f3869c9863a201d9fb2e8e5695ca531794ebb795) ice axe nerf for swing speed - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/f3869c9863a201d9fb2e8e5695ca531794ebb795",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1559354206262141038",
-   "timestamp": "2026-10-12T23:56:54.173000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`5de56ed`](https://github.com/TriggerPush/Redzs/commit/5de56edcd4b2823047c70cc6c963e45349611eca) melee range buffs ill do more tmrw - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/5de56edcd4b2823047c70cc6c963e45349611eca",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1558608657732861985",
-   "timestamp": "2026-10-10T22:34:21.552000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`e47fd6b`](https://github.com/TriggerPush/Redzs/commit/e47fd6bd9a98b07a2470dc0a708e6f0c005bea10) Delete zombiesurvival/backgrounds directory - TriggerPush",
-     "url": "https://github.com/TriggerPush/Redzs/commit/e47fd6bd9a98b07a2470dc0a708e6f0c005bea10",
-     "color": 7506394,
-     "author": "TriggerPush",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557129639409750027",
-   "timestamp": "2026-10-06T20:37:16.105000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`a8d4cbd`](https://github.com/TriggerPush/Redzs/commit/a8d4cbde96aba6e64619c0a05b1807e09a335d99) add function for bots to use demiboss  - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/a8d4cbde96aba6e64619c0a05b1807e09a335d99",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557058826123878431",
-   "timestamp": "2026-10-06T15:55:52.902000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`989e29b`](https://github.com/TriggerPush/Redzs/commit/989e29bedd6685ee9c9a40b86f2bef2c075f19f1) remove the stubberx craft - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/989e29bedd6685ee9c9a40b86f2bef2c075f19f1",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
