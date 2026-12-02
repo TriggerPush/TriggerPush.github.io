@@ -47,6 +47,70 @@
  },
  "messages": [
   {
+   "id": "1577533604525907990",
+   "timestamp": "2026-12-02T03:55:20.476000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Trigger_Push",
+    "avatar": "https://cdn.discordapp.com/avatars/1130942982556745909/e0603ad2215dc03844d79280704703fd.png?size=64"
+   },
+   "content": "Note, it only supports images, gifs, and limited video formats. Use webm if you want to use a video format.",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1577533360681783412",
+   "timestamp": "2026-12-02T03:54:22.339000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`77db7e9`](https://github.com/TriggerPush/Redcore/commit/77db7e918e7f12d964ce18c7b4873250d1678700) Add playurl. Super admin only - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/77db7e918e7f12d964ce18c7b4873250d1678700",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1577533192565428296",
+   "timestamp": "2026-12-02T03:53:42.257000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`7e708a8`](https://github.com/TriggerPush/Redcore/commit/7e708a879fa314e3f52281246b850baf06900aeb) Add quick admin playurl and spray by: - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/7e708a879fa314e3f52281246b850baf06900aeb",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1576670491098480822",
    "timestamp": "2026-11-29T18:45:38.199000+00:00",
    "edited": null,
@@ -4616,81 +4680,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`989e29b`](https://github.com/TriggerPush/Redzs/commit/989e29bedd6685ee9c9a40b86f2bef2c075f19f1) remove the stubberx craft - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/989e29bedd6685ee9c9a40b86f2bef2c075f19f1",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557057947375501369",
-   "timestamp": "2026-10-06T15:52:23.392000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`bd5643c`](https://github.com/TriggerPush/Redzs/commit/bd5643c0a3011401f1ab5b8bce291ebca4a80fa8) forgot this too :wilted_rose: - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/bd5643c0a3011401f1ab5b8bce291ebca4a80fa8",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557054058764828692",
-   "timestamp": "2026-10-06T15:36:56.275000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`3f00789`](https://github.com/TriggerPush/Redzs/commit/3f007892d6cbdf905b6e227080dc7c723e5de748) forgot to remove scar stock :blind: - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/3f007892d6cbdf905b6e227080dc7c723e5de748",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1557053565682327633",
-   "timestamp": "2026-10-06T15:34:58.715000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`4b07d3b`](https://github.com/TriggerPush/Redzs/commit/4b07d3bd17ef57c6c0f717274bf8c06ce85ae7c9) t6 guns final stock removal - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/4b07d3bd17ef57c6c0f717274bf8c06ce85ae7c9",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
