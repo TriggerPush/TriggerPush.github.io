@@ -47,6 +47,131 @@
  },
  "messages": [
   {
+   "id": "1578437894841045128",
+   "timestamp": "2026-12-04T15:48:40.088000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "and qualities",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578437879967916093",
+   "timestamp": "2026-12-04T15:48:36.542000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "Also added colored text for the branches",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578437800997687348",
+   "timestamp": "2026-12-04T15:48:17.714000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [
+    {
+     "url": "data/media/1578437800997687348-1578437800708276405.jpg",
+     "name": "204B291.JPG",
+     "type": "image/jpeg",
+     "width": 2580,
+     "height": 1080
+    }
+   ],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578437655333445797",
+   "timestamp": "2026-12-04T15:47:42.985000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[TriggerPush/Redzs] New comment on commit `63c922d`",
+     "description": "lowk might have to do more but meh.",
+     "url": "https://github.com/TriggerPush/Redzs/commit/63c922d2027f0dbd848774345642a99bbe94ad56#commitcomment-213388868",
+     "color": null,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1578437444863533177",
+   "timestamp": "2026-12-04T15:46:52.805000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`63c922d`](https://github.com/TriggerPush/Redzs/commit/63c922d2027f0dbd848774345642a99bbe94ad56) new branch based stuff - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/63c922d2027f0dbd848774345642a99bbe94ad56",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1578437158321131590",
+   "timestamp": "2026-12-04T15:45:44.488000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[TriggerPush/Redzs] New comment on commit `332a1ea`",
+     "description": "without scrap.",
+     "url": "https://github.com/TriggerPush/Redzs/commit/332a1eacecbde0cac414159cd1074a91b02b3cd5#commitcomment-213388580",
+     "color": null,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1578437068655427748",
    "timestamp": "2026-12-04T15:45:23.110000+00:00",
    "edited": null,
@@ -4579,112 +4704,6 @@
      "height": 724
     }
    ],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561112902566547479",
-   "timestamp": "2026-10-17T20:25:20.047000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`c986995`](https://github.com/TriggerPush/Redzs/commit/c98699510dd4a1b1f8b0de072cad586568bba386) Redesign for the Options/Settings menu - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/c98699510dd4a1b1f8b0de072cad586568bba386",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1559617157401157684",
-   "timestamp": "2026-10-13T17:21:46.610000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "and also nerfed the buildup to 95 instead of 45 and nerfed the damage slightly",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1559617053047136357",
-   "timestamp": "2026-10-13T17:21:21.730000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "so now its no longer fucked and bugged",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1559617015084482742",
-   "timestamp": "2026-10-13T17:21:12.679000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "Changed the Magdump net code a bit",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1559615641223307357",
-   "timestamp": "2026-10-13T17:15:45.125000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`2e04026`](https://github.com/TriggerPush/Redzs/commit/2e04026b709bb938f19194613d625e4b13fcb8e6) Ubercharge fix and nerf - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/2e04026b709bb938f19194613d625e4b13fcb8e6",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1559578028672024588",
-   "timestamp": "2026-10-13T14:46:17.594000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "```Butcher Knife range 48 -> 62.\n\n'Chipper' Shotgun number of shots 10 -> 9 ,\n clipsize from 6 -> 4 ,\n Spread Max from 2 -> 4 and Spread Minimum from 1.75 -> 2.75.\n\nCrowbar range 55 -> 65.\nUpgrade for range is nerfed original modifier is 3 now its 2.25.\n\nFrying Pan range 50 -> 62.\n\nMeat Hook range 50 -> 63.5\n\nIce Axe range 52 -> 61.25 \nUpgrade for range is nerfed original modifier is 3 now its 2.45.\n\n'Masamune' Katana damage 116 -> 106 , range 95 -> 85\n\nLadle range 58 -> 62.5 \nUpgrade for range is nerfed original modifier is 4 now its 3.25.\n\nMeat Tenderizer range 60 -> 67.4.\n\nPickaxe range 78 -> 72. \n\nPipe range 53 -> 65\n\nPlank range 48 -> 62\nUpgrade for range is nerfed original modifier is 4 now its 3.25.\n\nPot range 50 -> 62\n\n'Splinter' Sawed-Off Shotgun damage 11.35 -> 12.45 \n Spread Max from 9 -> 6 and Spread Minimum from 7.75 -> 4.75.\n\nSledgehammer range 64 -> 67.4 .\n\nStunbaton range 49 -> 62.\n\nKnife range 52 - 62 attack delay 0.85 -> 0.55 .\n\nAxe range 55 - 65.\n\nShovel range 68 - 73.\n\nthis might need some rebalancing in the future.\n\n ```",
-   "mentions": {},
-   "attachments": [],
    "embeds": [],
    "reactions": []
   }
