@@ -47,6 +47,120 @@
  },
  "messages": [
   {
+   "id": "1578541032008720597",
+   "timestamp": "2026-12-04T22:38:29.905000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [
+    {
+     "url": "data/media/1578541032008720597-1578541031564116130.png",
+     "name": "LmpwZw.png",
+     "type": "image/webp",
+     "width": 360,
+     "height": 360
+    }
+   ],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578540845676892160",
+   "timestamp": "2026-12-04T22:37:45.480000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "and also why tf did it have 94 range",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578540780820242433",
+   "timestamp": "2026-12-04T22:37:30.017000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`de85f93`](https://github.com/TriggerPush/Redzs/commit/de85f9336405764e1fa477334ebebee515708bf7) now its tier 3 - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/de85f9336405764e1fa477334ebebee515708bf7",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1578540416540745769",
+   "timestamp": "2026-12-04T22:36:03.166000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "and its tier 3 now",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578540379584593943",
+   "timestamp": "2026-12-04T22:35:54.355000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "also explode hammer 40 points to 65",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1578540311821684859",
+   "timestamp": "2026-12-04T22:35:38.199000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`bdb856f`](https://github.com/TriggerPush/Redzs/commit/bdb856fd98eb3ee9e70759f8f16ed4851ff8004a) prices are now the same for melee - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/bdb856fd98eb3ee9e70759f8f16ed4851ff8004a",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1578533830267248804",
    "timestamp": "2026-12-04T22:09:52.876000+00:00",
    "edited": null,
@@ -4573,121 +4687,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`07149bf`](https://github.com/TriggerPush/Redzs/commit/07149bf88028ae74f807984e92a2130f6c71fb4a) Numerous Fixes to zs settings menu - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/07149bf88028ae74f807984e92a2130f6c71fb4a",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1561165536887439392",
-   "timestamp": "2026-10-17T23:54:29.047000+00:00",
-   "edited": null,
-   "author": {
-    "name": "SOMEHUMAN",
-    "avatar": "https://cdn.discordapp.com/avatars/689526528484048903/ab3c92956ecd196cc243bb1c419dd255.png?size=64"
-   },
-   "content": "LMAOOO",
-   "mentions": {
-    "994938354560946247": "Dark Red"
-   },
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561158097442046104",
-   "timestamp": "2026-10-17T23:24:55.345000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Captain𝕭𝖆𝖑𝖑𝖘",
-    "avatar": "https://cdn.discordapp.com/avatars/464846665707421716/4f5c506bd4cd1f6fa1c7e8aa013c427f.png?size=64"
-   },
-   "content": "Finally nigga",
-   "mentions": {
-    "994938354560946247": "Dark Red"
-   },
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561122861849247797",
-   "timestamp": "2026-10-17T21:04:54.525000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "<@689526528484048903>",
-   "mentions": {
-    "689526528484048903": "SOMEHUMAN"
-   },
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561122649697165344",
-   "timestamp": "2026-10-17T21:04:03.944000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "https://medal.tv/games/garrys-mod/clips/nKivwJKOTYhYOBdgE?invite=cr-MSxmcm0sMjA3NzY0MTA1",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "Untitled - Clipped Garry's Mod with Medal.tv",
-     "description": "Watch Untitled by skeleton88 and millions of other Garry's Mod videos on Medal. #garrysmod",
-     "url": "https://medal.tv/games/garrys-mod/clips/nKivwJKOTYhYOBdgE?invite=cr-MSxmcm0sMjA3NzY0MTA1",
-     "color": null,
-     "author": "skeleton88",
-     "footer": null,
-     "thumbnail": "data/media/1561122649697165344-e0-thumb.jpg",
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1561118663527108699",
-   "timestamp": "2026-10-17T20:48:13.567000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "<@464846665707421716>",
-   "mentions": {
-    "464846665707421716": "Captain𝕭𝖆𝖑𝖑𝖘"
-   },
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561118429031825459",
-   "timestamp": "2026-10-17T20:47:17.659000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`7c0b993`](https://github.com/TriggerPush/Redzs/commit/7c0b993ed056c337bdf6315698a2e70173afc812) bodygroup serverside - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/7c0b993ed056c337bdf6315698a2e70173afc812",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
