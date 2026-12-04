@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1578437068655427748",
+   "timestamp": "2026-12-04T15:45:23.110000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`332a1ea`](https://github.com/TriggerPush/Redzs/commit/332a1eacecbde0cac414159cd1074a91b02b3cd5) overhaul remantling so you can switch branches - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/332a1eacecbde0cac414159cd1074a91b02b3cd5",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1577534628330217557",
    "timestamp": "2026-12-02T03:59:24.570000+00:00",
    "edited": null,
@@ -4661,31 +4686,6 @@
    "mentions": {},
    "attachments": [],
    "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1559552012939432059",
-   "timestamp": "2026-10-13T13:02:54.960000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`eee0b55`](https://github.com/TriggerPush/Redzs/commit/eee0b55b2574e4a218134763585c27273a4d2fb3) Small Weapon Rebalance Update - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/eee0b55b2574e4a218134763585c27273a4d2fb3",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
    "reactions": []
   }
  ]
