@@ -47,6 +47,22 @@
  },
  "messages": [
   {
+   "id": "1578543533542084649",
+   "timestamp": "2026-12-04T22:48:26.317000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Trigger_Push",
+    "avatar": "https://cdn.discordapp.com/avatars/1130942982556745909/e0603ad2215dc03844d79280704703fd.png?size=64"
+   },
+   "content": "ask the person who coded it...",
+   "mentions": {
+    "994938354560946247": "Dark Red"
+   },
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
    "id": "1578541032008720597",
    "timestamp": "2026-12-04T22:38:29.905000+00:00",
    "edited": null,
@@ -4662,31 +4678,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`546ab06`](https://github.com/TriggerPush/Redzs/commit/546ab06e038796b7a08009b83640e76a94ebc160) Add Support for new viewmodel pos settings option - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/546ab06e038796b7a08009b83640e76a94ebc160",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1561437114162348113",
-   "timestamp": "2026-10-18T17:53:38.115000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`07149bf`](https://github.com/TriggerPush/Redzs/commit/07149bf88028ae74f807984e92a2130f6c71fb4a) Numerous Fixes to zs settings menu - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/07149bf88028ae74f807984e92a2130f6c71fb4a",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
