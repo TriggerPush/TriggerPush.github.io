@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1579145944203526248",
+   "timestamp": "2026-12-06T14:42:12.211000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`12e67b3`](https://github.com/TriggerPush/Redzs/commit/12e67b3e4d32f13955f3db9af3da99510f097fa9) sound - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/12e67b3e4d32f13955f3db9af3da99510f097fa9",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1579143500111417407",
    "timestamp": "2026-12-06T14:32:29.494000+00:00",
    "edited": null,
@@ -4683,20 +4708,6 @@
      "fields": []
     }
    ],
-   "reactions": []
-  },
-  {
-   "id": "1561786186828226755",
-   "timestamp": "2026-10-19T17:00:43.524000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "shield would always proc at 300 hp now its every 600 hp",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
    "reactions": []
   }
  ]
