@@ -47,6 +47,81 @@
  },
  "messages": [
   {
+   "id": "1579142978151120937",
+   "timestamp": "2026-12-06T14:30:25.049000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`5666099`](https://github.com/TriggerPush/Redzs/commit/5666099582e87513366583e5908ca16fef0f4c82) New Weapon 'Paratrooper' Battle Rifle - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/5666099582e87513366583e5908ca16fef0f4c82",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1579142054879961119",
+   "timestamp": "2026-12-06T14:26:44.924000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`e903102`](https://github.com/TriggerPush/Redzs/commit/e903102d551c019cdbf018f8906c270d3fd4feb8) Killicon - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/e903102d551c019cdbf018f8906c270d3fd4feb8",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1579141852513304597",
+   "timestamp": "2026-12-06T14:25:56.676000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`392094d`](https://github.com/TriggerPush/Redzs/commit/392094dc1003a03d7f0b58b82ae92ac803884497) New Weapon 'Indemn' Battle Axe - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/392094dc1003a03d7f0b58b82ae92ac803884497",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1579141284466008225",
    "timestamp": "2026-12-06T14:23:41.243000+00:00",
    "edited": null,
@@ -4612,79 +4687,6 @@
    "attachments": [],
    "embeds": [],
    "reactions": []
-  },
-  {
-   "id": "1561439418131423294",
-   "timestamp": "2026-10-18T18:02:47.424000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "yeah that shit was too busted",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561437925579694242",
-   "timestamp": "2026-10-18T17:56:51.572000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`9a2edd1`](https://github.com/TriggerPush/Redzs/commit/9a2edd1a8a455da9795ed8c90ee9b5295689a834) fix weapons not working with viewmodel pos - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/9a2edd1a8a455da9795ed8c90ee9b5295689a834",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1561437574256394241",
-   "timestamp": "2026-10-18T17:55:27.810000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`61c6551`](https://github.com/TriggerPush/Redzs/commit/61c655136a6f94e3b225f49a0fd96fb46875ca6e) remove alyx gun - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/61c655136a6f94e3b225f49a0fd96fb46875ca6e",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": [
-    {
-     "count": 1,
-     "emoji": {
-      "id": null,
-      "name": "🥀",
-      "animated": false
-     }
-    }
-   ]
   }
  ]
 }
