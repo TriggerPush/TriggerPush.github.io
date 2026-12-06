@@ -47,6 +47,56 @@
  },
  "messages": [
   {
+   "id": "1579143500111417407",
+   "timestamp": "2026-12-06T14:32:29.494000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`bd2c5a1`](https://github.com/TriggerPush/Redzs/commit/bd2c5a1beb9e65b4eb729341c93ac6ca8f392bbf) Add New Weapons to the shop - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/bd2c5a1beb9e65b4eb729341c93ac6ca8f392bbf",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1579143187560403095",
+   "timestamp": "2026-12-06T14:31:14.976000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`ddf081b`](https://github.com/TriggerPush/Redzs/commit/ddf081b74f47fe1cd8768f8596dcced83dc340a9) Add files via upload - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/ddf081b74f47fe1cd8768f8596dcced83dc340a9",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1579142978151120937",
    "timestamp": "2026-12-06T14:30:25.049000+00:00",
    "edited": null,
@@ -4644,45 +4694,6 @@
     "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
    },
    "content": "shield would always proc at 300 hp now its every 600 hp",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561786024881823789",
-   "timestamp": "2026-10-19T17:00:04.913000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`591e5a7`](https://github.com/TriggerPush/Redzs/commit/591e5a7f771029bb96cebf55db003342220bf1d0) nerf frost marrow shield is now based on hp scale - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/591e5a7f771029bb96cebf55db003342220bf1d0",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1561439443712348193",
-   "timestamp": "2026-10-18T18:02:53.523000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "and served no real purpose",
    "mentions": {},
    "attachments": [],
    "embeds": [],
