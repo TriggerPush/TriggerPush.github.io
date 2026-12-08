@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1579872130038763653",
+   "timestamp": "2026-12-08T14:47:48.406000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`20e8f93`](https://github.com/TriggerPush/Redzs/commit/20e8f931d30416da3825b554622f4c09783edd0f) fix the dismantle bug for trinkets - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/20e8f931d30416da3825b554622f4c09783edd0f",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1579145944203526248",
    "timestamp": "2026-12-06T14:42:12.211000+00:00",
    "edited": null,
@@ -4683,31 +4708,6 @@
    "mentions": {},
    "attachments": [],
    "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561906133621542925",
-   "timestamp": "2026-10-20T00:57:21.068000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`481bcf6`](https://github.com/TriggerPush/Redzs/commit/481bcf62eb2de95a0cb3af80d3a28ab60a5660e1) Fixed prop snap - TriggerPush",
-     "url": "https://github.com/TriggerPush/Redzs/commit/481bcf62eb2de95a0cb3af80d3a28ab60a5660e1",
-     "color": 7506394,
-     "author": "TriggerPush",
-     "footer": null,
-     "fields": []
-    }
-   ],
    "reactions": []
   }
  ]
