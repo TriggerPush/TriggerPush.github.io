@@ -58,7 +58,32 @@
    "mentions": {},
    "attachments": [],
    "embeds": [],
-   "reactions": []
+   "reactions": [
+    {
+     "count": 1,
+     "emoji": {
+      "id": null,
+      "name": "🇬",
+      "animated": false
+     }
+    },
+    {
+     "count": 1,
+     "emoji": {
+      "id": null,
+      "name": "🇦",
+      "animated": false
+     }
+    },
+    {
+     "count": 1,
+     "emoji": {
+      "id": null,
+      "name": "🇾",
+      "animated": false
+     }
+    }
+   ]
   },
   {
    "id": "1579548081286815917",
