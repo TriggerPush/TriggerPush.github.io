@@ -47,6 +47,56 @@
  },
  "messages": [
   {
+   "id": "1580235135075229878",
+   "timestamp": "2026-12-09T14:50:15.551000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`cbda9d7`](https://github.com/TriggerPush/Redzs/commit/cbda9d7cd8253f4892a2077ae58dad35d58d3001) . - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/cbda9d7cd8253f4892a2077ae58dad35d58d3001",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1580234888223924319",
+   "timestamp": "2026-12-09T14:49:16.697000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`208962d`](https://github.com/TriggerPush/Redzs/commit/208962d0a05862d3a9e5010d9b271f5688013704) New Inventory Look and Better UI - LOLAIM3423423432",
+     "url": "https://github.com/TriggerPush/Redzs/commit/208962d0a05862d3a9e5010d9b271f5688013704",
+     "color": 7506394,
+     "author": "LOLAIM3423423432",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1579872130038763653",
    "timestamp": "2026-12-08T14:47:48.406000+00:00",
    "edited": null,
@@ -4669,45 +4719,6 @@
      "fields": []
     }
    ],
-   "reactions": []
-  },
-  {
-   "id": "1561965134908235998",
-   "timestamp": "2026-10-20T04:51:48.071000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`11cf4f6`](https://github.com/TriggerPush/Redzs/commit/11cf4f6780e6c95348b7cc3aa5f7414560646ab0) actually make prop replace good pt 1 - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/11cf4f6780e6c95348b7cc3aa5f7414560646ab0",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1561906419337396377",
-   "timestamp": "2026-10-20T00:58:29.188000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "w coolin update",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
    "reactions": []
   }
  ]
