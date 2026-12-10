@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1580704121097289809",
+   "timestamp": "2026-12-10T21:53:50.532000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`bd0c8ae`](https://github.com/TriggerPush/Redcore/commit/bd0c8ae9513b504d4a5f30014be8ca54f01634ee) its now called titles like NN + multiple icons - evil-red",
+     "url": "https://github.com/TriggerPush/Redcore/commit/bd0c8ae9513b504d4a5f30014be8ca54f01634ee",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1580701942844235858",
    "timestamp": "2026-12-10T21:45:11.196000+00:00",
    "edited": null,
@@ -4697,22 +4722,6 @@
    },
    "content": "🔥🔥🔥🔥",
    "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561971618740314163",
-   "timestamp": "2026-10-20T05:17:33.937000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "<@689526528484048903>",
-   "mentions": {
-    "689526528484048903": "SOMEHUMAN"
-   },
    "attachments": [],
    "embeds": [],
    "reactions": []
