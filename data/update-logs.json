@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1580701942844235858",
+   "timestamp": "2026-12-10T21:45:11.196000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`3377721`](https://github.com/TriggerPush/Redcore/commit/3377721657b8e75fe177b3f1ae360c1cd792f4e5) New tag system (note if this breaks revert it) - evil-red",
+     "url": "https://github.com/TriggerPush/Redcore/commit/3377721657b8e75fe177b3f1ae360c1cd792f4e5",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1580324773240770560",
    "timestamp": "2026-12-09T20:46:26.955000+00:00",
    "edited": null,
@@ -4690,32 +4715,6 @@
    },
    "attachments": [],
    "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561971570157682698",
-   "timestamp": "2026-10-20T05:17:22.354000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "https://medal.tv/games/garrys-mod/clips/nLgi2xs65xM1DaHxh?invite=cr-MSxrU3EsMjA3NzY0MTA1",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "Better Prop replace - Clipped Garry's Mod with Medal.tv",
-     "description": "Watch Better Prop replace by skeleton88 and millions of other Garry's Mod videos on Medal. #garrysmod",
-     "url": "https://medal.tv/games/garrys-mod/clips/nLgi2xs65xM1DaHxh?invite=cr-MSxrU3EsMjA3NzY0MTA1",
-     "color": null,
-     "author": "skeleton88",
-     "footer": null,
-     "thumbnail": "data/media/1561971570157682698-e0-thumb.jpg",
-     "fields": []
-    }
-   ],
    "reactions": []
   }
  ]
