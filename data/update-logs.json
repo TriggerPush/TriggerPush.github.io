@@ -47,6 +47,20 @@
  },
  "messages": [
   {
+   "id": "1581450971714945165",
+   "timestamp": "2026-12-12T23:21:33.595000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Trigger_Push",
+    "avatar": "https://cdn.discordapp.com/avatars/1130942982556745909/e0603ad2215dc03844d79280704703fd.png?size=64"
+   },
+   "content": "Also updated the json file.",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
    "id": "1581449984040108154",
    "timestamp": "2026-12-12T23:17:38.115000+00:00",
    "edited": null,
@@ -4718,20 +4732,6 @@
     "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
    },
    "content": "or something",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561972166365290538",
-   "timestamp": "2026-10-20T05:19:44.501000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "anyways sleep time for me",
    "mentions": {},
    "attachments": [],
    "embeds": [],
