@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1581449984040108154",
+   "timestamp": "2026-12-12T23:17:38.115000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`6dcfdd8`](https://github.com/TriggerPush/Redcore/commit/6dcfdd82e08760471c47ea41fad7d251461ab1c8) This might be a terrible way to add this. Oh well. - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/6dcfdd82e08760471c47ea41fad7d251461ab1c8",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1580704121097289809",
    "timestamp": "2026-12-10T21:53:50.532000+00:00",
    "edited": null,
@@ -4707,20 +4732,6 @@
     "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
    },
    "content": "anyways sleep time for me",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1561971903931879445",
-   "timestamp": "2026-10-20T05:18:41.932000+00:00",
-   "edited": null,
-   "author": {
-    "name": "SOMEHUMAN",
-    "avatar": "https://cdn.discordapp.com/avatars/689526528484048903/ab3c92956ecd196cc243bb1c419dd255.png?size=64"
-   },
-   "content": "🔥🔥🔥🔥",
    "mentions": {},
    "attachments": [],
    "embeds": [],
