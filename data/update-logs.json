@@ -47,6 +47,31 @@
  },
  "messages": [
   {
+   "id": "1581717460535480362",
+   "timestamp": "2026-12-13T17:00:29.481000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`4333528`](https://github.com/TriggerPush/Redcore/commit/4333528d0c811a241889a44af357957218e6fe9f) Multiple spray fixes - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/4333528d0c811a241889a44af357957218e6fe9f",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1581704040348131421",
    "timestamp": "2026-12-13T16:07:09.859000+00:00",
    "edited": null,
@@ -4721,31 +4746,6 @@
    "mentions": {},
    "attachments": [],
    "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1563304127285698753",
-   "timestamp": "2026-10-23T21:32:28.731000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`33da469`](https://github.com/TriggerPush/Redzs/commit/33da4691e33722499ea0221a32a59434d849a8fd) Add deployable data table so you can get zcredits - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/33da4691e33722499ea0221a32a59434d849a8fd",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
    "reactions": []
   }
  ]
