@@ -49,6 +49,95 @@
  },
  "messages": [
   {
+   "id": "1585889812727079086",
+   "timestamp": "2026-12-25T05:19:55.762000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`d7f364b`](https://github.com/TriggerPush/Redcore/commit/d7f364be7ba2f4d36950efc40ffc8cc137b714e0) mapvote system, with chat changes. - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/d7f364be7ba2f4d36950efc40ffc8cc137b714e0",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1585889578265477172",
+   "timestamp": "2026-12-25T05:18:59.862000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`9cab765`](https://github.com/TriggerPush/Redcore/commit/9cab7654525d68dad8f8a835815394fbe4528bd7) Add files via upload - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/9cab7654525d68dad8f8a835815394fbe4528bd7",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1585889242679083101",
+   "timestamp": "2026-12-25T05:17:39.852000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Trigger_Push",
+    "avatar": "https://cdn.discordapp.com/avatars/1130942982556745909/e0603ad2215dc03844d79280704703fd.png?size=64"
+   },
+   "content": "Update, will follow up soon.",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1585889127977590905",
+   "timestamp": "2026-12-25T05:17:12.505000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1572840853200703589/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redcore:main] 1 new commit",
+     "description": "[`a9018b6`](https://github.com/TriggerPush/Redcore/commit/a9018b626b9c35d52937e5261fe35c8296aab901) Add files via upload - TriggerPush",
+     "url": "https://github.com/TriggerPush/Redcore/commit/a9018b626b9c35d52937e5261fe35c8296aab901",
+     "color": 7506394,
+     "author": "TriggerPush",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1582076735728386222",
    "timestamp": "2026-12-14T16:48:07.362000+00:00",
    "edited": null,
@@ -4684,82 +4773,6 @@
    "attachments": [],
    "embeds": [],
    "reactions": []
-  },
-  {
-   "id": "1563318840702533724",
-   "timestamp": "2026-10-23T22:30:56.683000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "now deals damage to boards in single rather than a clump",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1563318743315255327",
-   "timestamp": "2026-10-23T22:30:33.464000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "only burns wood props instead of every prop",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": []
-  },
-  {
-   "id": "1563318684502589482",
-   "timestamp": "2026-10-23T22:30:19.442000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`a6fc48b`](https://github.com/TriggerPush/Redzs/commit/a6fc48b48a993075d6759a7b271d1f81f5bb7074) revamp Inferno boss and Mini Inferno zombie - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/a6fc48b48a993075d6759a7b271d1f81f5bb7074",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1563308107453698149",
-   "timestamp": "2026-10-23T21:48:17.677000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Captain𝕭𝖆𝖑𝖑𝖘",
-    "avatar": "https://cdn.discordapp.com/avatars/464846665707421716/4f5c506bd4cd1f6fa1c7e8aa013c427f.png?size=64"
-   },
-   "content": "Gay",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [],
-   "reactions": [
-    {
-     "count": 1,
-     "emoji": {
-      "id": null,
-      "name": "🏳️‍⚧️",
-      "animated": false
-     }
-    }
-   ]
   }
  ]
 }
