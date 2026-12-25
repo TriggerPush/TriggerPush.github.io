@@ -49,6 +49,31 @@
  },
  "messages": [
   {
+   "id": "1585972968561840129",
+   "timestamp": "2026-12-25T10:50:21.658000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`0643295`](https://github.com/TriggerPush/Redzs/commit/0643295703a54ccf54f65f08ffe03bf532d64ab6) yes - evil-red",
+     "url": "https://github.com/TriggerPush/Redzs/commit/0643295703a54ccf54f65f08ffe03bf532d64ab6",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1585971651689054229",
    "timestamp": "2026-12-25T10:45:07.691000+00:00",
    "edited": null,
@@ -4759,25 +4784,6 @@
      "author": "LOLAIM3423423432",
      "footer": null,
      "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1564622982855524486",
-   "timestamp": "2026-10-27T12:53:08.402000+00:00",
-   "edited": null,
-   "author": {
-    "name": "Dark Red",
-    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "gifv",
-     "video": "data/media/1564622982855524486-e0-vid.mp4"
     }
    ],
    "reactions": []
