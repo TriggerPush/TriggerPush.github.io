@@ -49,6 +49,81 @@
  },
  "messages": [
   {
+   "id": "1585969485435900055",
+   "timestamp": "2026-12-25T10:36:31.216000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`fb0f11d`](https://github.com/TriggerPush/Redzs/commit/fb0f11defef02e4bca4590c24d48368270f3c611) fix this - evil-red",
+     "url": "https://github.com/TriggerPush/Redzs/commit/fb0f11defef02e4bca4590c24d48368270f3c611",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1585969373904896081",
+   "timestamp": "2026-12-25T10:36:04.625000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`ee117c2`](https://github.com/TriggerPush/Redzs/commit/ee117c211e875f7ec183ea7d4e8a9f62d99be4fc) oops - evil-red",
+     "url": "https://github.com/TriggerPush/Redzs/commit/ee117c211e875f7ec183ea7d4e8a9f62d99be4fc",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
+   "id": "1585969259912364092",
+   "timestamp": "2026-12-25T10:35:37.447000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`755f8a8`](https://github.com/TriggerPush/Redzs/commit/755f8a88cf1b2e0cd706d1d21acfad6adf5c28f0) ..... - evil-red",
+     "url": "https://github.com/TriggerPush/Redzs/commit/755f8a88cf1b2e0cd706d1d21acfad6adf5c28f0",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1585968116297637899",
    "timestamp": "2026-12-25T10:31:04.788000+00:00",
    "edited": null,
@@ -4702,81 +4777,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`9c72555`](https://github.com/TriggerPush/Redzs/commit/9c725553670c01076507fee705cfd70ed9c81a63) orange - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/9c725553670c01076507fee705cfd70ed9c81a63",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1564620324220182580",
-   "timestamp": "2026-10-27T12:42:34.534000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`f91286d`](https://github.com/TriggerPush/Redzs/commit/f91286d17e822174ea9906d475fe8aa254fc5e83) add status_burn to the status hud - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/f91286d17e822174ea9906d475fe8aa254fc5e83",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1564620045152161943",
-   "timestamp": "2026-10-27T12:41:27.999000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`0530c66`](https://github.com/TriggerPush/Redzs/commit/0530c66f2d3ddfaf4d9cb9e68f0a11d209f78777) revamp status_burn to vanilla like code - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/0530c66f2d3ddfaf4d9cb9e68f0a11d209f78777",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1563337894045683792",
-   "timestamp": "2026-10-23T23:46:39.354000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`98a5d76`](https://github.com/TriggerPush/Redzs/commit/98a5d76d36e6a21d0c4768132042967127c156bf) fix buildup draw - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/98a5d76d36e6a21d0c4768132042967127c156bf",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
