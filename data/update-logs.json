@@ -49,6 +49,45 @@
  },
  "messages": [
   {
+   "id": "1586172306500091976",
+   "timestamp": "2026-12-26T00:02:27.526000+00:00",
+   "edited": null,
+   "author": {
+    "name": "Dark Red",
+    "avatar": "https://cdn.discordapp.com/avatars/994938354560946247/3abe3978f6ffd6b7f41d1c0c6fca1bf3.png?size=64"
+   },
+   "content": "+ buy remaining scrap.",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [],
+   "reactions": []
+  },
+  {
+   "id": "1586172117399900293",
+   "timestamp": "2026-12-26T00:01:42.441000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`e7dae54`](https://github.com/TriggerPush/Redzs/commit/e7dae542990d2b0392c05ab19c5d06f06b9f7bd4) brug. - evil-red",
+     "url": "https://github.com/TriggerPush/Redzs/commit/e7dae542990d2b0392c05ab19c5d06f06b9f7bd4",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1586171480184594604",
    "timestamp": "2026-12-25T23:59:10.517000+00:00",
    "edited": null,
@@ -4730,56 +4769,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`6087183`](https://github.com/TriggerPush/Redzs/commit/6087183b565d92d47df0c37578c4f78f595a3701) new reload sound - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/6087183b565d92d47df0c37578c4f78f595a3701",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1564979720427282552",
-   "timestamp": "2026-10-28T12:30:41.267000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`ced75d8`](https://github.com/TriggerPush/Redzs/commit/ced75d892f6571ca5b67e693f7bf37d1739dc21d) model - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/ced75d892f6571ca5b67e693f7bf37d1739dc21d",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1564979538381774999",
-   "timestamp": "2026-10-28T12:29:57.864000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`2899d6d`](https://github.com/TriggerPush/Redzs/commit/2899d6dbb7160463c076910c956a7e670d4c7723) alyxgun viewmodel materials - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/2899d6dbb7160463c076910c956a7e670d4c7723",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
