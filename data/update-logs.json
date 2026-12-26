@@ -49,6 +49,31 @@
  },
  "messages": [
   {
+   "id": "1586253914733547562",
+   "timestamp": "2026-12-26T05:26:44.445000+00:00",
+   "edited": null,
+   "author": {
+    "name": "GitHub",
+    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
+   },
+   "content": "",
+   "mentions": {},
+   "attachments": [],
+   "embeds": [
+    {
+     "kind": "rich",
+     "title": "[Redzs:main] 1 new commit",
+     "description": "[`c0ba9ca`](https://github.com/TriggerPush/Redzs/commit/c0ba9ca37772767575fc309dc026fce9283cffa2) Added Auto Reload Setting . - evil-red",
+     "url": "https://github.com/TriggerPush/Redzs/commit/c0ba9ca37772767575fc309dc026fce9283cffa2",
+     "color": 7506394,
+     "author": "evil-red",
+     "footer": null,
+     "fields": []
+    }
+   ],
+   "reactions": []
+  },
+  {
    "id": "1586172306500091976",
    "timestamp": "2026-12-26T00:02:27.526000+00:00",
    "edited": null,
@@ -4744,31 +4769,6 @@
      "title": "[Redzs:main] 1 new commit",
      "description": "[`68924e9`](https://github.com/TriggerPush/Redzs/commit/68924e9d7813023061b506a60dac2d4e822c7d4e) delete old useless model vtfs that i used like ... - LOLAIM3423423432",
      "url": "https://github.com/TriggerPush/Redzs/commit/68924e9d7813023061b506a60dac2d4e822c7d4e",
-     "color": 7506394,
-     "author": "LOLAIM3423423432",
-     "footer": null,
-     "fields": []
-    }
-   ],
-   "reactions": []
-  },
-  {
-   "id": "1564980004461219981",
-   "timestamp": "2026-10-28T12:31:48.986000+00:00",
-   "edited": null,
-   "author": {
-    "name": "GitHub",
-    "avatar": "https://cdn.discordapp.com/avatars/1550275925306900600/e57fd67dc7ca0cc840a0e87a82281bc5.png?size=64"
-   },
-   "content": "",
-   "mentions": {},
-   "attachments": [],
-   "embeds": [
-    {
-     "kind": "rich",
-     "title": "[Redzs:main] 1 new commit",
-     "description": "[`6087183`](https://github.com/TriggerPush/Redzs/commit/6087183b565d92d47df0c37578c4f78f595a3701) new reload sound - LOLAIM3423423432",
-     "url": "https://github.com/TriggerPush/Redzs/commit/6087183b565d92d47df0c37578c4f78f595a3701",
      "color": 7506394,
      "author": "LOLAIM3423423432",
      "footer": null,
